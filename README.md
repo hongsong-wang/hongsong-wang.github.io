@@ -26,7 +26,7 @@ Featured Academic Talks:
 
 Research Highlights:
 
-[Awesome Skeleton-Based Human Action Understanding](https://hongsong-wang.github.io/skeleton_action_awesome/)
+[Awesome Skeleton-Based Action Understanding](https://hongsong-wang.github.io/skeleton_action_awesome/)
 
 [Awesome Human Motion Generation](https://hongsong-wang.github.io/motion_generation_awesome/)
 
