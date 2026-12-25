@@ -12,6 +12,14 @@ Selected Representative Works:
 
 [Foundation Model for Skeleton-Based Human Action Understanding](https://github.com/wengwanjiang/FoundSkelModel/)
 
+Research Highlights:
+
+[Awesome Skeleton-Based Action Understanding](https://hongsong-wang.github.io/skeleton_action_awesome/)
+
+[Awesome Human Motion Generation](https://hongsong-wang.github.io/motion_generation_awesome/)
+
+[Awesome Image Generation and Editing](https://hongsong-wang.github.io/awesome_image_generation/)
+
 Selected Courses:
 
 [OpenCV + Python：图像与视频处理基础（8讲）](https://github.com/hongsong-wang/OpenCV-Python-Image-Processing)
@@ -24,11 +32,6 @@ Featured Academic Talks:
 
 [高保真数字人生成与多模态动作驱动](https://github.com/hongsong-wang/DigitialHumanModeling/)
 
-Research Highlights:
-
-[Awesome Skeleton-Based Action Understanding](https://hongsong-wang.github.io/skeleton_action_awesome/)
-
-[Awesome Human Motion Generation](https://hongsong-wang.github.io/motion_generation_awesome/)
 
 Miscellaneous:
 
