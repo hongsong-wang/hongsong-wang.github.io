@@ -24,6 +24,12 @@ Featured Academic Talks:
 
 [高保真数字人生成与多模态动作驱动](https://github.com/hongsong-wang/DigitialHumanModeling/)
 
+Research Highlights:
+
+[Awesome Skeleton-Based Human Action Understanding](https://hongsong-wang.github.io/skeleton_action_awesome/)
+
+[Awesome Human Motion Generation](https://hongsong-wang.github.io/motion_generation_awesome/)
+
 Miscellaneous:
 
 [Paper Portal of Vision-Language-Learning-Robotics, 历年顶会论文门户网站](https://hongsong-wang.github.io/CV_Paper_Portal/)
